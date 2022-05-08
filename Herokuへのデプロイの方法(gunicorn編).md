@@ -7,7 +7,9 @@ https://devcenter.heroku.com/ja/articles/getting-started-with-python#-2
 heroku login​ コマンドを使って Heroku CLI にログインできるかを確認します。
 
 # アプリケーションを準備する
-gunicornはインストールしておくこと。
+gunicornがインストールされていない場合にはインストールしておくこと。
+
+`docker-compose run --entrypoint "poetry add gunicorn" qin-todo`
 
 使用する Python バージョンを指定する runtime.txt、および Python の依存関係マネージャである Pip が使用する requirements.txt​
 及びHerokuのプラットフォーム上にあるWebアプリがどのようなコマンドで実行されるのかを記述するファイルであるProcfileを準備する。

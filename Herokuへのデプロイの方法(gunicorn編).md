@@ -1,4 +1,10 @@
-# Heroku CLI のダウンロード
+# Herokuにアカウントを作成と Heroku CLI のダウンロード
+
+- アカウント作成
+
+https://id.heroku.com/login
+
+- Heroku CLIのダウンロード
 
 https://devcenter.heroku.com/ja/articles/getting-started-with-python#-2
 

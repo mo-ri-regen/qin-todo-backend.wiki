@@ -39,9 +39,11 @@ DBがpostgreになっているので、postgresqlに置き換えることが必�
 # herokuで新しいアプリを作成する。
 - Heroku Dashboardで新規アプリケーションを作成
 
+<img width="558" alt="スクリーンショット 2022-05-08 11 01 07" src="https://user-images.githubusercontent.com/35921987/167278700-13f43a31-5dfa-49ef-86f7-537dc496efc9.png">
 
 - add-onsにpostgresqlを検索し選択
 
+<img width="922" alt="スクリーンショット 2022-05-08 11 02 40" src="https://user-images.githubusercontent.com/35921987/167278701-27933dce-3454-4231-b12e-f114f260ec67.png">
 
 # heroku　CLIを使ってアップロード
 

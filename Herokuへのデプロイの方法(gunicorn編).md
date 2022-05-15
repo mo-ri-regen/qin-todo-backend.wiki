@@ -86,6 +86,7 @@ myappのところは、自分で設定した新しいアプリの名前にする
 ローカルリポジトリの非main​ブランチ (以下の例だとtestbranch​) から Heroku にコードをデプロイするには、次の構文を使用して、リモートの main​ ブランチにプッシュされるようにします。
 
 `$　git push heroku testbranch:main -f` 
+
 -fは、強制的にpushする時に用いる。
 
 8. migrationをする。
